@@ -1,0 +1,127 @@
+:root {
+    --bg-color: #121212;
+    --card-bg: #1e1e1e;
+    --text-color: #e0e0e0;
+    --accent-color: #00ff88; /* สีเขียวมินต์สว่าง */
+    --error-color: #ff4d4d;
+    --input-bg: #2a2a2a;
+}
+
+* {
+    box-sizing: border-box;
+    font-family: 'Sarabun', sans-serif;
+}
+
+body {
+    background-color: var(--bg-color);
+    background: radial-gradient(circle at top right, #1a1a2e, #121212);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    margin: 0;
+    color: var(--text-color);
+}
+
+.form-card {
+    background: var(--card-bg);
+    padding: 40px;
+    border-radius: 20px;
+    box-shadow: 0 15px 35px rgba(0, 0, 0, 0.5);
+    width: 100%;
+    max-width: 450px;
+    border: 1px solid #333;
+}
+
+h2 {
+    margin: 0 0 5px 0;
+    text-align: center;
+    color: var(--accent-color);
+    letter-spacing: 1px;
+}
+
+.author {
+    text-align: center;
+    font-size: 0.85em;
+    color: #888;
+    margin-bottom: 30px;
+}
+
+.input-box {
+    margin-bottom: 20px;
+}
+
+.input-box label {
+    display: block;
+    margin-bottom: 8px;
+    font-size: 14px;
+    color: #bbb;
+}
+
+/* ตกแต่ง Input ช่องกรอกข้อมูล */
+input[type="text"],
+input[type="email"],
+input[type="password"],
+select,
+textarea {
+    width: 100%;
+    padding: 12px;
+    background: var(--input-bg);
+    border: 1px solid #444;
+    border-radius: 10px;
+    color: white;
+    font-size: 15px;
+    transition: 0.3s;
+}
+
+input:focus, select:focus, textarea:focus {
+    border-color: var(--accent-color);
+    outline: none;
+    box-shadow: 0 0 10px rgba(0, 255, 136, 0.2);
+}
+
+/* Radio & Checkbox */
+.radio-group, .check-group {
+    display: flex;
+    gap: 15px;
+    padding-top: 5px;
+}
+
+input[type="radio"], input[type="checkbox"] {
+    accent-color: var(--accent-color); /* เปลี่ยนสีวงกลม/ติ๊กถูก */
+    cursor: pointer;
+}
+
+/* ปุ่มกดแบบมีแสง (Glow) */
+.btn-glow {
+    width: 100%;
+    padding: 14px;
+    background: var(--accent-color);
+    color: #000;
+    border: none;
+    border-radius: 10px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.4s;
+    text-transform: uppercase;
+    margin-top: 10px;
+}
+
+.btn-glow:hover {
+    box-shadow: 0 0 20px rgba(0, 255, 136, 0.6);
+    transform: translateY(-2px);
+}
+
+/* Error Message */
+.error {
+    color: var(--error-color);
+    font-size: 12px;
+    margin-top: 5px;
+    display: block;
+    height: 14px;
+}
+
+input.invalid {
+    border-color: var(--error-color);
+}

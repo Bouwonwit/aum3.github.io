@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dark Form - นายบวรวิทย์ ฤทธิ์สว่าง</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Sarabun:wght@300;400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+
+<div class="form-card">
+    <form id="darkForm">
+        <h2>ลงทะเบียนสมาชิก</h2>
+        <p class="author">ผู้จัดทำ: นายบวรวิทย์ ฤทธิ์สว่าง</p>
+
+        <!-- Text Box -->
+        <div class="input-box">
+            <label>ชื่อ-นามสกุล</label>
+            <input type="text" id="username" placeholder="กรอกชื่อของคุณ">
+            <span class="error" id="nameError"></span>
+        </div>
+
+        <!-- Email -->
+        <div class="input-box">
+            <label>อีเมล</label>
+            <input type="email" id="email" placeholder="example@email.com">
+            <span class="error" id="emailError"></span>
+        </div>
+
+        <!-- Password -->
+        <div class="input-box">
+            <label>รหัสผ่าน</label>
+            <input type="password" id="password" placeholder="รหัสผ่าน (6 ตัวขึ้นไป)">
+            <span class="error" id="passError"></span>
+        </div>
+
+        <!-- Select -->
+        <div class="input-box">
+            <label>สายงานที่สนใจ</label>
+            <select id="job">
+                <option value="">-- เลือกสายงาน --</option>
+                <option value="frontend">Frontend Developer</option>
+                <option value="backend">Backend Developer</option>
+                <option value="designer">UX/UI Designer</option>
+            </select>
+        </div>
+
+        <!-- Radio Button -->
+        <div class="input-box">
+            <label>ประเภทสมาชิก</label>
+            <div class="radio-group">
+                <label class="radio-item">
+                    <input type="radio" name="type" value="free" checked> ฟรี
+                </label>
+                <label class="radio-item">
+                    <input type="radio" name="type" value="premium"> พรีเมียม
+                </label>
+            </div>
+        </div>
+
+        <!-- Checkbox -->
+        <div class="input-box">
+            <label>ความสนใจเพิ่มเติม</label>
+            <div class="check-group">
+                <label><input type="checkbox" value="ai"> AI</label>
+                <label><input type="checkbox" value="cloud"> Cloud</label>
+                <label><input type="checkbox" value="iot"> IoT</label>
+            </div>
+        </div>
+
+        <!-- Textarea -->
+        <div class="input-box">
+            <label>ข้อความถึงเรา</label>
+            <textarea id="message" rows="3" placeholder="พิมพ์ข้อความที่นี่..."></textarea>
+        </div>
+
+        <!-- Submit Button -->
+        <button type="submit" class="btn-glow">ส่งข้อมูล</button>
+    </form>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
